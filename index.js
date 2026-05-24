@@ -15,7 +15,7 @@ app.use(cookieParser());
 
 // Enhanced CORS configuration
 const allowedOrigins = [
-  "https://safai-f.vercel.app",
+  "https://safa-f.vercel.app",
 //   "https://fawahaljabal.com",
   "http://localhost:5173",
 ];
